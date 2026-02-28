@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS dosyaları
+.DS_Store
+
+# CSV veya raporlar (opsiyonel)
+data/*.csv
